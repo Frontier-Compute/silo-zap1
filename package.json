@@ -1,0 +1,17 @@
+{
+  "name": "@frontiercompute/silo-zap1",
+  "version": "0.1.0",
+  "description": "Attest Silo agent actions to Zcash via ZAP1",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": ["zcash", "zap1", "attestation", "ai-agent", "silo"],
+  "author": "Zk-nd3r <zk_nd3r@frontiercompute.io>",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
