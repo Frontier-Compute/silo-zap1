@@ -16,7 +16,7 @@ async function post(config: SiloConfig, body: object): Promise<AttestResult> {
   const base = config.apiUrl ?? "https://pay.frontiercompute.io";
   const res = await fetch(`${base}/attest`, {
     method: "POST",
-    headers: { "Content-Type": "application/json", "X-Api-Key": config.apiKey },
+    headers: { "Content-Type": "application/json", Authorization: `Bearer ${config.apiKey}` },
     body: JSON.stringify({ agentId: config.agentId, ...body }),
   });
   if (!res.ok) throw new Error(`attest failed: ${res.status}`);
