@@ -1,5 +1,9 @@
 # silo-zap1
 
+[![npm](https://img.shields.io/npm/v/@frontiercompute/silo-zap1)](https://www.npmjs.com/package/@frontiercompute/silo-zap1)
+![downloads](https://img.shields.io/npm/dw/@frontiercompute/silo-zap1)
+![license](https://img.shields.io/npm/l/@frontiercompute/silo-zap1)
+
 Attest Silo agent actions to Zcash via ZAP1.
 
 Silo picked ZEC for private AI payments. This fills the missing piece: on-chain proof of what your agent actually did. Every action gets a leaf hash anchored to the Zcash chain via [ZAP1](https://github.com/Frontier-Compute/zap1).
@@ -50,6 +54,15 @@ const proof = await verifyProof("https://pay.frontiercompute.io", result.leafHas
 ## Protocol
 
 Built on [ZAP1](https://github.com/Frontier-Compute/zap1) - a Zcash memo-anchored attestation protocol. Live proofs visible at `https://pay.frontiercompute.io/verify/{leafHash}`.
+
+## Related Packages
+
+| Package | What it does |
+|---------|-------------|
+| [@frontiercompute/zcash-ika](https://www.npmjs.com/package/@frontiercompute/zcash-ika) | Zcash + Bitcoin signing via Ika 2PC-MPC |
+| [@frontiercompute/zcash-mcp](https://www.npmjs.com/package/@frontiercompute/zcash-mcp) | MCP server for Zcash (22 tools) |
+| [@frontiercompute/openclaw-zap1](https://www.npmjs.com/package/@frontiercompute/openclaw-zap1) | OpenClaw skill for ZAP1 attestation |
+| [@frontiercompute/zap1](https://www.npmjs.com/package/@frontiercompute/zap1) | ZAP1 attestation client |
 
 ## License
 
